@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    /* Keep UI minimal and touch-friendly (mobile-first) */
+    :root { --bg:#f7f7f7; --muted:#666; --accent:#0b84ff; }
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    body{display:flex;align-items:center;justify-content:center;background:var(--bg);color:#111}
+    .card{width:min(640px,96vw);height:min(420px,84vh);background:#fff;border-radius:12px;box-shadow:0 6px 30px rgba(10,10,10,0.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;box-sizing:border-box}
+    .status{font-size:14px;color:var(--muted);text-align:center;max-width:90%}
+    .log{font-family:monospace;background:#f2f6fb;border-radius:8px;padding:10px;max-height:140px;overflow:auto;width:100%;box-sizing:border-box;font-size:13px;color:#0b2b44}
+    button{appearance:none;border:0;border-radius:8px;padding:10px 14px;font-weight:600;background:var(--accent);color:#fff;min-width:120px}
+    .row{display:flex;gap:10px}
+  </style>
+  <title>Cleaner</title>
+</head>
+<body>
+  <div class="card" role="application" aria-label="Cleaner UI">
+    <div class="status" id="status">Attempting to remove element with id "websim-logo-container" (including in shadow roots)...</div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="row">
+      <button id="forceScan">Force scan now</button>
+      <button id="stopBtn">Stop auto-scan</button>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
